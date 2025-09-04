@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+}
+.bg{
+    width:100%;
+    position: absolute;
+    z-index: -1;
+    opacity: 0.7;
+}
+.container{
+   
+    max-width: 80%;
+    padding: 34px;
+    margin:auto;
+ 
+}
+.container h1,p,h3{
+   text-align: center;
+}
+.submitmsg{
+    color:yellow;
+    font-size: 15px;
+}
+
+input,textarea{
+    font-size: 25px;
+    border: 2px solid black;
+width:66%;
+margin: 11px;
+padding: 7px;
+margin-left: 20%;
+}
+.btn-1{
+    font-size: 25px;
+    background-color: rgb(226, 43, 171);
+    width:11%;
+    margin: 18px;
+    padding: 7px;
+    margin-left: 50%;
+    align-items: center;
+    border: 2px solid white;
+  
+}
+.submitmsg p{
+    font-size: 19px;
+    color:yellow;
+   
+}
